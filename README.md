@@ -1,6 +1,38 @@
-# Vue 3 + Vite
+# Enzo Radel — Portfolio
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Landing page pessoal para posicionamento como Desenvolvedor Backend PHP/Laravel Pleno (vagas nacionais).
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
-# portfolio
+## Stack
+
+- **Vue 3** (Composition API) + **Vite**
+- **CSS puro** (sem Tailwind ou frameworks de UI)
+- Tema dark com cor de destaque roxa
+
+## Como rodar
+
+```bash
+# Instalar dependências
+npm install
+
+# Desenvolvimento (com hot reload)
+npm run dev
+
+# Build para produção
+npm run build
+
+# Preview do build
+npm run preview
+```
+
+Após `npm run dev`, acesse o endereço exibido no terminal (geralmente `http://localhost:5173`).
+
+## Estrutura
+
+- **`src/data/profile.js`** — Conteúdo editável (nome, textos, projetos, stack, contato). Alterar aqui atualiza o site.
+- **`src/components/`** — NavBar, FooterBar
+- **`src/sections/`** — Hero, ValueProps, Projects, WorkProcess, Stack, About, Contact
+- **`src/style.css`** — Estilos globais (variáveis de tema, botões, cards, chips)
+
+## Deploy
+
+O build gera os arquivos estáticos em `dist/`. Basta publicar essa pasta em qualquer hospedagem estática (Vercel, Netlify, GitHub Pages, etc.).
